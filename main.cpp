@@ -17,6 +17,12 @@ double perimeterTriangle(double a, double b, double c) {
     return a + b + c;
 }
 
+// Функция 3: проверка существования треугольника
+bool isTriangle(double a, double b, double c) {
+    if (a <= 0 || b <= 0 || c <= 0) return false;
+    return (a + b > c) && (a + c > b) && (b + c > a);
+}
+
 double readDouble(const char* prompt) {
     double value;
     while (true) {
@@ -39,12 +45,22 @@ int main() {
         cout << "\n=== Меню (Вариант 5) ===\n";
         cout << "1 - Площадь треугольника (формула Герона)\n";
         cout << "2 - Периметр треугольника\n";
+        cout << "3 - Проверка существования треугольника\n";
         cout << "0 - Выход\n";
         cout << "Выбор: ";
         cin >> choice;
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
         switch (choice) {
+            case 3: {
+                double a = readDouble("Введите сторону a: ");
+                double b = readDouble("Введите сторону b: ");
+                double c = readDouble("Введите сторону c: ");
+                cout << (isTriangle(a, b, c)
+                        ? "Треугольник существует.\n"
+                        : "Треугольник не существует.\n");
+                break;
+            }
             case 2: {
                 double a = readDouble("Введите сторону a: ");
                 double b = readDouble("Введите сторону b: ");
