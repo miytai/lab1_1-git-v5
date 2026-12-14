@@ -12,6 +12,11 @@ double areaTriangle(double a, double b, double c) {
     return sqrt(p * (p - a) * (p - b) * (p - c));
 }
 
+// Функция 2: периметр треугольника
+double perimeterTriangle(double a, double b, double c) {
+    return a + b + c;
+}
+
 double readDouble(const char* prompt) {
     double value;
     while (true) {
@@ -33,12 +38,20 @@ int main() {
     do {
         cout << "\n=== Меню (Вариант 5) ===\n";
         cout << "1 - Площадь треугольника (формула Герона)\n";
+        cout << "2 - Периметр треугольника\n";
         cout << "0 - Выход\n";
         cout << "Выбор: ";
         cin >> choice;
         cin.ignore(numeric_limits<streamsize>::max(), '\n');
 
         switch (choice) {
+            case 2: {
+                double a = readDouble("Введите сторону a: ");
+                double b = readDouble("Введите сторону b: ");
+                double c = readDouble("Введите сторону c: ");
+                cout << "Периметр = " << perimeterTriangle(a, b, c) << "\n";
+                break;
+            }
             case 1: {
                 double a = readDouble("Введите сторону a: ");
                 double b = readDouble("Введите сторону b: ");
