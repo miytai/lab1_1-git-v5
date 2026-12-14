@@ -36,7 +36,7 @@ double readDouble(const char* prompt) {
 int main() {
     int choice;
     do {
-        cout << "\n=== Меню (Вариант 5) ===\n";
+        cout << "\n=== Меню программы (Вариант 5) ===\n";
         cout << "1 - Площадь треугольника (формула Герона)\n";
         cout << "2 - Периметр треугольника\n";
         cout << "0 - Выход\n";
