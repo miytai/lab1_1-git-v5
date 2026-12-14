@@ -1,0 +1,24 @@
+# Артефакты сборки C++
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+app
+app.exe
+
+# Папки сборки
+build/
+cmake-build-*/
+
+# Служебные файлы IDE
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Временные файлы
+*.tmp
+*~
